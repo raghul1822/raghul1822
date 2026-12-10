@@ -1,24 +1,20 @@
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:4F46E5,50:7C3AED,100:9333EA&text=Raghul%20A&fontColor=ffffff&fontSize=60&fontAlignY=40&desc=Aspiring%20AI%20Engineer%20%7C%20Generative%20AI%20%7C%20LLM%20Applications&descAlignY=60" alt="Raghul A Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:4F46E5,50:7C3AED,100:9333EA&text=Raghul%20A&fontColor=ffffff&fontSize=60&fontAlignY=40&desc=Aspiring%20AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Agentic%20AI&descAlignY=60" alt="Raghul A Banner"/>
 </p>
 
 <p align="center">
-   <a href="mailto:raghul182202@gmail.com">
+  <a href="mailto:raghul182202@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="45"/>
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-
   <a href="https://www.linkedin.com/in/raghul-ai-python/">
     <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-
   <a href="https://github.com/raghul1822">
     <img src="https://skillicons.dev/icons?i=github" height="45"/>
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-
   <a href="https://leetcode.com/u/Raghul1802/">
     <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="45"/>
   </a>
@@ -28,9 +24,9 @@
 
 # About Me
 
-Final-year Computer Science student and aspiring AI Engineer, learning to build intelligent software systems with **Large Language Models**, **Retrieval-Augmented Generation**, and **Agentic AI**.
+Final-year Computer Science student and aspiring AI Engineer, building intelligent software with **Large Language Models**, **Retrieval-Augmented Generation (RAG)**, and **Agentic AI**.
 
-I'm focused on Generative AI & LLM product development — currently working toward building RAG pipelines, multi-agent systems, and fine-tuned LLMs using **Python**, **LangChain**, and **FastAPI**.
+I focus on Generative AI and LLM product development, currently working toward RAG pipelines, multi-agent systems, and fine-tuned LLMs using **Python**, **LangChain**, and **FastAPI**.
 
 ### Focus Areas
 
@@ -43,16 +39,15 @@ I'm focused on Generative AI & LLM product development — currently working tow
         <li>Retrieval-Augmented Generation (RAG)</li>
         <li>Multi-Agent Systems</li>
         <li>Agentic AI Workflows</li>
+        <li>LLM Fine-Tuning</li>
         <li>AI Automation</li>
-        <li>Machine Learning Engineering</li>
         <li>Python Backend Development</li>
       </ul>
     </td>
     <td width="30%" align="center">
-    <img width="250" src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python Logo" />
+      <img width="250" src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python Logo" />
     </td>
     <td width="30%" align="center">
-      <!-- Swap this with your AI GIF if you want! -->
       <img width="250" src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Logo" />
     </td>
   </tr>
@@ -67,69 +62,69 @@ I'm focused on Generative AI & LLM product development — currently working tow
 | Generative AI | Prompt Engineering, LLM Integration, AI Applications |
 | RAG Systems | Vector Search, Semantic Retrieval, Knowledge Assistants |
 | Agentic AI | Multi-Agent Workflows, Planning Systems |
-| **LLM Fine-Tuning**     | Adapting pretrained models for custom tasks    |
-| **Backend Engineering** | FastAPI, REST APIs                             |
+| **LLM Fine-Tuning** | Adapting pretrained models for custom tasks |
+| **Local LLMs** | Running open-source models with Ollama |
+| **Backend Engineering** | FastAPI, Flask, REST APIs |
 
 ---
 
 # Tech Stack
 
-## Languages
+### Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,mysql,postgresql" />
-</p>
+<img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,html,css" alt="Languages" />
 
-## AI / Machine Learning
+### AI and Data Science
 
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-<img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LangGraph-4B0082?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/Transformers-FFCC00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge"/>
-</p>
 
-## Backend Development
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="48" alt="TensorFlow"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="48" alt="PyTorch"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48" alt="NumPy"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="48" alt="Matplotlib"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="48" alt="Scikit-learn"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask" />
-</p>
 
-## Databases
+### Backend and Databases
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,sqlite" />
-</p>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,postgresql,sqlite" alt="Backend and Databases" />
 
-## Cloud, DevOps & Tools
+### Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode,linux" />
-</p>
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,git,github,figma,notion" alt="Tools" />
 
-## Data Science
+### Linux and DevOps
 
-<p>
-  <img src="https://skillicons.dev/icons?i=anaconda" height="50" alt="Anaconda"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"
-       height="50" alt="Pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg"
-       height="50" alt="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg"
-       height="50" alt="Matplotlib"/>
-</p>
-
-## Design & Visualization
-<p>
-<img src="https://skillicons.dev/icons?i=figma" />
-</p>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,aws,windows" alt="Linux and DevOps" />
 
 ---
 
 # Featured Projects
+
+<details>
+<summary><b>Ollama Chat Assistant</b></summary>
+
+### Overview
+
+Local LLM chat assistant built with Ollama and Streamlit. Includes a single-prompt script and a streaming chat interface with a model picker.
+
+| Category | Details |
+|-----------|---------|
+| Stack | Python 3.11+, Ollama, Streamlit, Requests, uv |
+| Model | qwen3:4b (configurable) |
+| Interface | Streamlit Streaming Chat UI |
+| Focus | Running Local LLMs, Streaming Responses |
+
+### Features
+
+- Single-prompt script calling the Ollama generate API
+- Streamlit chat UI with a model picker
+- Streaming token-by-token responses
+- Dependency management with uv
+
+🔗 [View Repository](https://github.com/raghul1822/Ollama_Chat_Assistant)
+
+</details>
 
 <details>
 <summary><b>Hotel Management System</b></summary>
@@ -253,6 +248,7 @@ Learning:
 Building:
   - RAG-based AI Assistants
   - Multi-Agent Systems
+  - Local LLM Applications with Ollama
   - Fine-Tuned LLM Experiments
   - Hotel Management Platform
 
@@ -262,31 +258,29 @@ Exploring:
   - Production AI Systems
 
 Open To:
+  - AI Engineer roles in India and remote (GenAI / Agentic AI)
   - AI Engineering Internships
   - Open Source Collaboration
-  - Mentorship & Learning Opportunities
   - Research Collaborations
 ```
 
 ---
 
 # Connect
+
 <p align="center">
   <a href="mailto:raghul182202@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="45"/>
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-
   <a href="https://www.linkedin.com/in/raghul-ai-python/">
     <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-
   <a href="https://github.com/raghul1822">
     <img src="https://skillicons.dev/icons?i=github" height="45"/>
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-
   <a href="https://leetcode.com/u/Raghul1802/">
     <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="45"/>
   </a>
@@ -295,8 +289,9 @@ Open To:
 ---
 
 # GitHub Analytics
+
 <p align="center">
-<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=raghul1822&theme=tokyonight&hide_border=true"/>
+  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=raghul1822&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -310,7 +305,5 @@ Open To:
 ---
 
 <p align="center">
-  <strong> Python Developer | AI Enthusiast | Always Learning • Always Building </strong>
+  <strong>AI Engineer | GenAI | Agentic AI | Always Learning • Always Building</strong>
 </p>
-
----

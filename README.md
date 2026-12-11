@@ -307,3 +307,5 @@ Open To:
 <p align="center">
   <strong>AI Engineer | GenAI | Agentic AI | Always Learning • Always Building</strong>
 </p>
+
+---
